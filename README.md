@@ -138,6 +138,7 @@ Analyze voice conversations for insights.
 | **Rev AI** | Transcription + insights | $0.02/min | [rev.ai](https://rev.ai) |
 | **CallRail** | Call tracking analytics | $45/month | [callrail.com](https://callrail.com) |
 | **Invoca** | AI-powered call analytics | Custom | [invoca.com](https://invoca.com) |
+| **TurnTune** | Compare Retell booking logs with calendar records | Free checks, optional $99 review | [TurnTune](https://turntune.kzahiri.workers.dev/booking-checks) |
 
 ---
 
